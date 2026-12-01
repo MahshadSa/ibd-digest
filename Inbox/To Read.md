@@ -3507,6 +3507,17 @@ Jie Feng | American Journal of Roentgenology | 2026-05-20
 
 # IBD
 
+### Primary sclerosing cholangitis: epidemiology, risk factors, pathophysiology, clinical features, diagnosis, and management.
+
+Added: 2026-11-23 | Source: [[Inbox/Papers/2026-11-23]]
+Song J, Wang B, Xia Q | Molecular biomedicine | 2026-11-21
+[10.1186/s43556-026-00662-7](https://doi.org/10.1186/s43556-026-00662-7)
+
+> [!abstract]- Abstract
+> Primary sclerosing cholangitis (PSC) is a rare cholangiopathy characterized by multifocal inflammation and fibrostenotic remodeling of the bile ducts, cholestasis, and increased risks of cholangiocarcinoma and colorectal cancer. No pharmacological therapy has yet improved transplant-free survival. Clinical care therefore depends on accurate phenotyping, surveillance, treatment of biliary and intestinal complications, and timely liver transplantation. Population-based and clinical studies define the epidemiology, risk factors, presentation, diagnosis, and management of PSC. Studies of human biospecimens, including microbiome and metabolomic analyses, describe biological changes associated with the disease, whereas organoid and animal models are used to investigate potential mechanisms. The available evidence links genetic susceptibility and PSC-associated inflammatory bowel disease to cholangiocyte injury, immune activation, disturbed bile acid homeostasis, and microbial alterations. At the bile duct interface, cholangiocyte senescence and barrier dysfunction may interact with microbial exposure and immune-cell recruitment to promote periductal fibrosis. PSC is therefore more plausibly viewed as a multicellular process than as the consequence of a single microbial, immune, or bile acid pathway. Whether dysbiosis and altered bile acid profiles contribute to disease development or instead reflect established PSC remains unresolved. Concomitant inflammatory bowel disease, medication use, biliary obstruction, and previous biliary interventions further complicate causal inference. Longitudinal human studies may distinguish early drivers from secondary changes. Mechanistic findings should ultimately improve patient phenotyping, surveillance, endoscopic management, and selection for targeted trials. Such trials will require biologically informed designs and endpoints that capture durable clinical benefit.
+
+---
+
 ### Extending health equity in IBD to incarcerated populations
 
 Added: 2026-11-14 | Source: [[Inbox/Papers/2026-11-14]]
