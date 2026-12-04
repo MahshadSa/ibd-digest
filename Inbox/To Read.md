@@ -3507,6 +3507,336 @@ Jie Feng | American Journal of Roentgenology | 2026-05-20
 
 # IBD
 
+### GLP-1 Receptor Agonists in Crohn's Disease: a Scoping Review of Reported Mechanisms and Clinical Evidence.
+
+Added: 2026-11-30 | Source: [[Inbox/Papers/2026-11-30]]
+Henriques JP, da Cunha Gomes Ribeiro R, Negrato CA | Current gastroenterology reports | 2026-11-28
+[10.1007/s11894-026-01072-z](https://doi.org/10.1007/s11894-026-01072-z)
+
+> [!abstract]- Abstract
+> PURPOSE OF REVIEW: Crohn's disease (CD) remains inadequately controlled in many patients, prompting interest in mechanistically distinct therapies. This review mapped the evidence on the effects and mechanisms of glucagon-like peptide - 1 receptor agonists (GLP-1RA) in CD. RECENT FINDINGS: Seven sources of evidence were identified, comprising pre-clinical and retrospective clinical cohorts. Pre-clinical data suggested barrier-related and anti-inflammatory effects of GLP-1 signaling in murine colitis, including mucin upregulation and GLP-1-dependent regulation of epithelial angiotensin-converting enzyme 2 (ACE2) expression, together with GLP-1R downregulation in inflamed mucosa. In observational cohorts, GLP-1RA use was associated with a lower risk of composite unfavorable outcomes in two cohorts of patients with CD and with reduced inflammatory bowel disease (IBD)-related surgery in one CD cohort. Lower hospitalization and steroid use were reported in overall IBD populations but were not significant in CD subgroups when reported separately. In one registry, the association reached significance only among patients with obesity. Weight loss was observed without a significant increase in disease flares. No randomized controlled trial has evaluated GLP-1RA specifically in CD. GLP-1RA show mechanistic plausibility and possible clinical benefit in CD, which may be more evident in patients with obesity, but clinical evidence derives solely from retrospective observational studies. The intestinal microbiome and creeping fat were not assessed in any included study. Both remain hypotheses to be tested first in preclinical models and then in randomized trials incorporating microbiome profiling, endoscopic endpoints, and body-mass-index-based stratification, before clinical recommendations can be established.
+
+---
+
+### Differential Segmental Healing in Patients with Inflammatory Bowel Disease.
+
+Added: 2026-11-30 | Source: [[Inbox/Papers/2026-11-30]]
+Shah KM, Gopal S, Holla R | Annals of African medicine | 2026-11-30
+[10.4103/aam.aam_639_26](https://doi.org/10.4103/aam.aam_639_26)
+
+> [!abstract]- Abstract
+> BACKGROUND: Inflammatory bowel disease (IBD) presents with distinct patterns of inflammation in Crohn's disease (CD) and ulcerative colitis (UC). Treatment goals have evolved from symptom management to achieving steroid-free deep remission and mucosal healing. This study aimed to assess segmental mucosal healing, clinical remission, and Health-Related Quality of Life (HRQoL) in IBD patients on medical therapy. MATERIALS AND METHODS: In this retrospective and prospective observational study conducted from March 2023 to August 2024, 50 patients each with CD and UC were evaluated. Disease activity was assessed using Crohn's Disease Activity Index and Simplified Endoscopic Activity Score for Crohn's Disease for CD and Truelove and Witts, Patient reported outcome (PRO2), and Ulcerative Colitis Endoscopic Index of Severity for UC. Patients received medical therapy, including mesalamine, steroids, immunosuppressants, or biologicals. Follow-up assessments were performed after 6-9 months, evaluating clinical remission, endoscopic response, segmental healing, and quality of life using IBD Control 8 questionnaire. RESULTS: Clinical remission was achieved in 88% of CD and 52% of UC patients. Endoscopic response was observed in 64% of CD and 62% of UC patients, while endoscopic remission was achieved in 34% of CD and 32% of UC patients. In CD, segmental endoscopic remission rates were as follows: terminal ileum (59.4%), right colon (56.7%), transverse colon (68.4%), left colon (58.3%), and rectum (48%). In UC, remission rates were terminal ileum (100%), right colon (72.2%), transverse colon (61.5%), left colon (26.6%), and rectum (15.5%). HRQoL targets were achieved in 68% and 54% of CD and UC patients, respectively. CONCLUSION: Segmental healing rates varied significantly across different bowel segments in both CD and UC, with proximal segments showing better healing rates than distal segments in UC. Left colonic healing showed a significant association with quality-of-life improvement.
+
+---
+
+### Beyond fistula volume: Towards multidimensional MRI assessment in perianal Crohn's disease.
+
+Added: 2026-11-30 | Source: [[Inbox/Papers/2026-11-30]]
+Zhang S, Peng S | Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland | 2026-12-01
+[10.1111/codi.70691](https://doi.org/10.1111/codi.70691)
+
+---
+
+### A workflow-oriented vision–language model with explicit diagnostic reasoning for breast ultrasound decision support
+
+Added: 2026-11-30 | Source: [[Inbox/Papers/2026-11-30]]
+Zhi Wang, Yuan Cheng, Shijie Chang | npj Digital Medicine | 2026-11-30
+[10.1038/s41746-026-03514-4](https://doi.org/10.1038/s41746-026-03514-4)
+
+---
+
+### Health outcomes of adults using wearable stethoscope after acute asthma exacerbation: a randomized controlled trial
+
+Added: 2026-11-30 | Source: [[Inbox/Papers/2026-11-30]]
+Mabel Qi He Leow, Ngiap Chuan Tan, Eileen Yi Ling Koh | npj Digital Medicine | 2026-11-30
+[10.1038/s41746-026-03310-0](https://doi.org/10.1038/s41746-026-03310-0)
+
+---
+
+### Shaping the Future of IBD Clinical Trials: From Therapeutic Acceleration to Methodological Transformation.
+
+Added: 2026-11-29 | Source: [[Inbox/Papers/2026-11-29]]
+Bouhnik Y, Ng J, Peyrin-Biroulet L | Clinics and research in hepatology and gastroenterology | 2026-11-27
+[10.1016/j.clinre.2026.102981](https://doi.org/10.1016/j.clinre.2026.102981)
+
+> [!abstract]- Abstract
+> Therapeutic innovation in inflammatory bowel disease (IBD) has increased the demands placed on clinical trials. Recruitment is declining, protocols are complex, costs are rising, and placebo exposure warrants scrutiny as effective therapies accumulate. Drawing on the Next-Gen IBD Trials 2026 meeting and a selective literature review, this narrative Review considers recruitment, endpoint assessment, regulatory requirements and trial methodology. Digital prescreening and artificial intelligence (AI) may support identification of potentially eligible patients, but improvements in recruitment, representativeness and workload require prospective evaluation. AI-assisted endoscopic and histological scoring may improve measurement of existing endpoints, subject to external validation and human oversight. Intestinal ultrasound offers complementary assessment, with emerging AI applications requiring further evaluation. Remote monitoring may provide longitudinal information but can also increase patient burden, digital exclusion, staff workload and costs. Intended use, data governance and regulatory acceptance remain central to implementation. Independently of AI, Bayesian inference, adaptive designs, master protocols and active comparators may improve evidence generation and reduce placebo exposure in appropriate settings. Progress should be judged by demonstrated scientific value, feasibility and patient relevance, rather than technological capability alone.
+
+---
+
+### Comparative efficacy of advanced therapies in biological-exposed ulcerative colitis - a network meta-analysis of randomized trials.
+
+Added: 2026-11-28 | Source: [[Inbox/Papers/2026-11-28]]
+Giri S, Kulkarni A, Nath P | European journal of gastroenterology & hepatology | 2027-01-01
+[10.1097/meg.0000000000003240](https://doi.org/10.1097/meg.0000000000003240)
+
+> [!abstract]- Abstract
+> Patients with ulcerative colitis who fail biological therapy represent a challenging population with limited comparative evidence to guide the sequencing of advanced treatments. The present network meta-analysis aimed to compare the efficacy of biologics and small molecules for the induction and maintenance of remission in biological-exposed ulcerative colitis. We conducted a systematic review of randomized controlled trials (RCTs) from MEDLINE, Embase, and Scopus enrolling adults with moderate-to-severe ulcerative colitis and prior exposure or failure to biologicals from inception to March 2025. Outcomes included induction and maintenance of clinical remission. Frequentist and Bayesian random-effects models were applied, and comparative efficacy was ranked using surface under the cumulative ranking curve (SUCRA) values. Twenty-one RCTs (n = 5417 induction; n = 3076 maintenance) were included. For induction, most advanced therapies outperformed placebo, though adalimumab, vedolizumab, ozanimod, and mirikizumab did not reach statistical significance. Upadacitinib ranked highest for induction (SUCRA: 89.3), followed by tofacitinib (88.5) and ustekinumab (77.5). For maintenance, all evaluated agents were superior to placebo. Upadacitinib ranked highest (SUCRA: 85.9), followed by vedolizumab (73.6) and etrasimod (71.8). Subgroup analysis of re-randomized studies confirmed the superiority of upadacitinib and vedolizumab. Certainty of evidence was generally low due to imprecision and publication bias. In biologic-experienced ulcerative colitis, upadacitinib demonstrated the highest efficacy for both induction and maintenance of remission, with tofacitinib and ustekinumab effective alternatives for induction, and vedolizumab a strong option for long-term maintenance. Further head-to-head trials in biologic-experienced populations are warranted.
+
+---
+
+### Pain and Sedative Prescribing and Diagnostic Delay in Inflammatory Bowel Disease: A National Population‐Based Cohort Study
+
+Added: 2026-11-28 | Source: [[Inbox/Papers/2026-11-28]]
+Samantha Baillie, Sonia Saxena, Jonathan Blackwell | Alimentary Pharmacology &amp; Therapeutics | 2026-11-27
+[10.1111/apt.71111](https://doi.org/10.1111/apt.71111)
+
+> [!abstract]- Abstract
+> ABSTRACT
+
+---
+
+### Narrow-band imaging vs artificial intelligence for colonic surveillance in inflammatory bowel disease: a prospective, crossover study. Results from the CLEAR-IBD (colorectal lesion evaluation assisted by real-time AI in inflammatory bowel disease) trial.
+
+Added: 2026-11-26 | Source: [[Inbox/Papers/2026-11-26]]
+Serra-Ruiz X, Pigrau M, Borruel N | Inflammatory bowel diseases | 2026-11-25
+[10.1093/ibd/izag253](https://doi.org/10.1093/ibd/izag253)
+
+> [!abstract]- Abstract
+> BACKGROUND: Artificial intelligence (AI)-based computer-aided detection (CADe) systems are increasingly used in colonoscopy but are trained mainly in non-inflammatory bowel disease (IBD) populations. The performance of AI-based CADe for detecting colitis-associated dysplasia compared with established imaging techniques remains unclear. OBJECTIVE: This study compared colorectal dysplasia miss rates (DMR) between a non-IBD-trained CADe system (ENDO-AID CADe, Olympus) and narrow-band imaging (NBI) in patients with IBD undergoing surveillance colonoscopy. METHODS: We conducted a unicentric, open-label, quasi-randomized crossover trial including IBD patients undergoing colorectal cancer surveillance. Each patient underwent colonoscopy with both CADe and NBI in alternating order. The primary outcome was the per-lesion DMR; a per-patient analysis was also performed. Sample size was pragmatically set at 60 patients based on previously published crossover studies comparing chromoendoscopy and NBI in this population. RESULTS: Sixty patients were included. In the per-lesion analysis, DMR was 42.9% (6/14) for NBI and 23.8% (5/21) for CADe (risk difference 19.0%; 95% CI, -11.2 to 46.9; P = .28). In the per-patient analysis, DMR was 16.7% (1/6) for NBI and 22.2% (2/9) for CADe (risk difference -5.6%; 95% CI, -40.8 to 37.2; P = 1.00). CADe detected more lesions overall than NBI (125 vs 75; P = .006), but a higher proportion were inflammatory (53.6% vs 13.3%; P < .001). NBI detected more hyperplastic lesions (66.7% vs 28%; P < .001). CONCLUSIONS: Dysplasia miss rates did not differ significantly between CADe and NBI, although wide CIs limit definitive conclusions and findings should be considered hypothesis generating. These results support further evaluation of AI as an adjunct to established endoscopic imaging, while highlighting the need for AI models specifically trained in IBD populations.
+
+---
+
+### Illuminating a therapeutic blind spot in small bowel Crohn’s disease
+
+Added: 2026-11-24 | Source: [[Inbox/Papers/2026-11-24]]
+Anders Forss | Inflammatory Bowel Diseases | 2026-11-23
+[10.1093/ibd/izag261](https://doi.org/10.1093/ibd/izag261)
+
+---
+
+### Reimagining inflammatory bowel disease in the age of artificial intelligence: discovery, care, education, and sustainability for the next decade
+
+Added: 2026-11-24 | Source: [[Inbox/Papers/2026-11-24]]
+Marietta Iacucci, Irene Zammarchi, Laurent Peyrin-Biroulet | Journal of Crohn's and Colitis | 2026-11-23
+[10.1093/ecco-jcc/jjag190](https://doi.org/10.1093/ecco-jcc/jjag190)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Long-term relapse after withdrawal of a biological agent in patients with inflammatory bowel disease.
+
+Added: 2026-11-24 | Source: [[Inbox/Papers/2026-11-24]]
+Colombo G, Jeanbert E, Caron B | Scandinavian journal of gastroenterology | 2026-11-24
+[10.1080/00365521.2026.2766467](https://doi.org/10.1080/00365521.2026.2766467)
+
+> [!abstract]- Abstract
+> BACKGROUND AND AIM: Most of the available studies assessed relapse rate in the 12 months after anti-TNF withdrawal in patients with inflammatory bowel disease (IBD). We assessed long-term outcomes after discontinuation of a biological agent in patients with IBD. CASE: This was a retrospective, single-center study. All adult (>18 years) patients, who have stopped biologic treatment for at least one year were included. Long-term relapse was defined as the restart of an advanced therapy for IBD more than one year after treatment discontinuation. A total of 57 patients were included in this study. Majority of patients had Crohn's disease (78.9%). The median duration of follow-up for the entire cohort was 64.6 [51.8] months. At time of treatment withdrawal, 77.2% were treated with anti TNF, 17.5% with vedolizumab, and 5.3% with ustekinumab. The rate of relapse more than one year after treatment discontinuation was 66.7% (38/57) in the whole cohort, with no differences across biologics (anti TNF (65.9%), ustekinumab (66.7%), and vedolizumab (70.0%)). The median time between discontinuation of treatment and relapse was 23.5 [25.7] months. No predictors could be identified. Of these 38 patients retreated for relapse, 85.7% were in clinical remission at 6 months with anti-TNF, 80% with ustekinumab, and 50% with vedolizumab. CONCLUSION: Two thirds of patients with IBD experienced relapse and a quarter underwent surgery more than one year after discontinuation of a biological agent. These results suggest that biologics should not be discontinued or that a tight monitoring should be initiated in case of withdrawal.
+
+---
+
+### Correction: 5.0 T versus 1.5 T and 3.0 T upper abdominal MRI: a prospective two‑cohort study of image quality and diagnostic confidence
+
+Added: 2026-11-24 | Source: [[Inbox/Papers/2026-11-24]]
+Liuhong Zhu, Danlan Lian, Jianjun Zhou | European Radiology | 2026-11-24
+[10.1007/s00330-026-13020-6](https://doi.org/10.1007/s00330-026-13020-6)
+
+---
+
+### Trichinella spiralis infection in pregnant mice alleviates TNBS-induced colitis in their offspring by reshaping the gut microbiota-metabolite axis.
+
+Added: 2026-11-24 | Source: [[Inbox/Papers/2026-11-24]]
+Liu X, Zhang T, Wang N | PLoS pathogens | 2026-11-01
+[10.1371/journal.ppat.1014806](https://doi.org/10.1371/journal.ppat.1014806)
+
+> [!abstract]- Abstract
+> Epidemiological surveys have shown that in regions with a high prevalence of Trichinella spiralis (T. spiralis) infection, the risk of neonates developing inflammatory bowel disease (IBD) is reduced. The hygiene hypothesis links the incidence of IBD to helminth infections. However, neonates typically do not acquire T. spiralis infection themselves. Thus, whether T. spiralis infection exerts a protective effect against neonatal IBD remains unclear. In this study, a T. spiralis infection model was established in pregnant mice, followed by the induction of colitis in their offspring. Through fecal microbiota transplantation, reinfusion of differential bacterial strains, and administration of its metabolites, we systematically investigated the protective mechanism of the T. spiralis-regulated gut microbiota and its metabolites in host offspring against IBD. T. spiralis infection in pregnant mice significantly alleviated the severity of colitis in their offspring, specifically in terms of weight recovery, decreased disease activity index (DAI), alleviated intestinal pathological conditions, and a restored balance in T-cell immune responses. Furthermore, reinfusion of the differential strain Bacteroides thetaiotaomicron and the administration of its metabolite spermidine also effectively mitigated colitis symptoms. These findings confirm that vertical transmission of the gut microbiota mediated by T. spiralis infection plays a protective role against colitis. This study provides a novel theoretical basis for the development of microbiome-based intervention strategies for IBD.
+
+---
+
+### From narrative reports to reusable data: Can open-weight language models bridge the gap?
+
+Added: 2026-11-24 | Source: [[Inbox/Papers/2026-11-24]]
+Chathura D. Kulathilake, Mohan L. Jayatilake | European Radiology | 2026-11-24
+[10.1007/s00330-026-13071-9](https://doi.org/10.1007/s00330-026-13071-9)
+
+---
+
+### Precision drug delivery for ulcerative colitis: engineering the colonic microenvironment for site-specific and responsive therapy.
+
+Added: 2026-11-22 | Source: [[Inbox/Papers/2026-11-22]]
+Sahu PK, Jain P, Ghosh V | International journal of pharmaceutics | 2026-11-21
+[10.1016/j.ijpharm.2026.127705](https://doi.org/10.1016/j.ijpharm.2026.127705)
+
+> [!abstract]- Abstract
+> Ulcerative colitis (UC) is a chronic, relapsing inflammatory bowel disease characterised by continuous inflammation and ulceration of the colonic mucosa, resulting from complex interactions among genetic susceptibility, environmental factors, intestinal barrier dysfunction, gut microbiota dysbiosis, and dysregulated immune responses. Although conventional therapies, including aminosalicylates, corticosteroids, immunomodulators, biologics, and small-molecule drugs have improved disease control, their clinical utility remains limited by incomplete therapeutic responses, adverse effects, loss of efficacy, and difficulties in achieving sustained remission. The present review offers an in-depth view of the emerging trends in molecular pharmacology and future drug-delivery systems for UC. UC-relevant molecular targets and pathological features of the colonic microenvironment be matched to site-specific or stimulus-responsive delivery strategies to improve local therapeutic exposure while limiting systemic toxicity, and clinical translation have been described. We discuss recent therapeutic advances targeting key inflammatory pathways (e.g. TNF-α, JAK-STAT, TYK2, IL-23/Th17, S1P receptors and PPAR-γ) and microbiome-directed approaches (e.g. faecal microbiota transplantation, microbial metabolites and postbiotics). Biomarker-driven approaches, such as faecal calprotectin and microbiota profiling, are emphasised as key components of precision medicine and treatment monitoring. Advanced Drug delivery mechanisms such as liposomes, polymeric nanoparticles, solid lipid nanoparticles, hydrogels, microparticles, nanogels and multifunctional theranostic systems provide opportunities for colon-specific drug delivery, controlled release, improved bioavailability, improved mucosal targeting and decreased systemic exposure. New approaches based on RNA-based therapeutics, CRISPR/Cas technologies and artificial intelligence-assisted drug delivery system design further increase the possibilities of personalised treatment. To summarise, the combination of molecularly targeted pharmacology with intelligent and site-specific drug-delivery technologies is an exciting avenue for enhancing therapeutic efficacy and reducing treatment-related toxicity and for furthering personalised management of UC. However, translation to widespread clinical practice will need to overcome challenges related to biocompatibility, gastrointestinal variability, scalability, manufacturing, controlled release, and regulatory approval.
+
+---
+
+### Early histological remission and prognosis in inflammatory bowel disease: a nationwide cohort study
+
+Added: 2026-11-22 | Source: [[Inbox/Papers/2026-11-22]]
+Karl Mårild, Jonas Söderling, Jonas F Ludvigsson | Journal of Crohn's and Colitis | 2026-11-21
+[10.1093/ecco-jcc/jjag195](https://doi.org/10.1093/ecco-jcc/jjag195)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Multimodal digital biomarker for asthma: complementary roles of vocal, clinical and demographic factors
+
+Added: 2026-11-22 | Source: [[Inbox/Papers/2026-11-22]]
+Vladimir Despotovic, Milena Despotovic, Guy Fagherazzi | npj Digital Medicine | 2026-11-22
+[10.1038/s41746-026-03465-w](https://doi.org/10.1038/s41746-026-03465-w)
+
+---
+
+### Cellular determinants of treatment-responsiveness in ulcerative colitis
+
+Added: 2026-11-20 | Source: [[Inbox/Papers/2026-11-20]]
+Anil Prabhu, Rena Cao, Simon Travis | Journal of Crohn's and Colitis | 2026-11-19
+[10.1093/ecco-jcc/jjag184](https://doi.org/10.1093/ecco-jcc/jjag184)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Hierarchical composite endpoints in clinical trials for inflammatory bowel disease
+
+Added: 2026-11-20 | Source: [[Inbox/Papers/2026-11-20]]
+Kira L Newman, Owen Albin, Peter D R Higgins | Inflammatory Bowel Diseases | 2026-11-19
+[10.1093/ibd/izag247](https://doi.org/10.1093/ibd/izag247)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Editorial: Therapeutic Drug Monitoring of Infliximab During Induction Therapy in IBD-Is This the Time for Model Informed Precision Dosing? Authors' Reply.
+
+Added: 2026-11-19 | Source: [[Inbox/Papers/2026-11-19]]
+Mohamedi JA, Liefferinckx C, Dreesen E | Alimentary pharmacology & therapeutics | 2026-11-18
+[10.1111/apt.71109](https://doi.org/10.1111/apt.71109)
+
+---
+
+### The TECCU-Based Telemonitoring Platform for Inflammatory Bowel Disease Is Cost-Effective: A Multicenter GETECCU Trial
+
+Added: 2026-11-19 | Source: [[Inbox/Papers/2026-11-19]]
+Mariam Aguas, Javier Del Hoyo, Pilar Nos | Clinical Gastroenterology and Hepatology | 2026-12-01
+[10.1016/j.cgh.2026.05.004](https://doi.org/10.1016/j.cgh.2026.05.004)
+
+---
+
+### Not all inflammation is equal: biomarker-structural discordance and flare risk in clinically stable small-bowel Crohn’s disease
+
+Added: 2026-11-18 | Source: [[Inbox/Papers/2026-11-18]]
+Offir Ukashi, Doron Yablecovitch, Ahmad Albshesh | Journal of Crohn's and Colitis | 2026-11-17
+[10.1093/ecco-jcc/jjag197](https://doi.org/10.1093/ecco-jcc/jjag197)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Epigenetics in inflammatory bowel disease: from mechanistic insights to personalized therapeutic strategies.
+
+Added: 2026-11-18 | Source: [[Inbox/Papers/2026-11-18]]
+Antunes CSR, Noble A, Satsangi J | Nature reviews. Gastroenterology & hepatology | 2026-11-16
+[10.1038/s41575-026-01275-9](https://doi.org/10.1038/s41575-026-01275-9)
+
+> [!abstract]- Abstract
+> Inflammatory bowel disease is a chronic immune-mediated disorder arising from interactions between genetic susceptibility, environmental exposure, microbial signals and immune regulation. Although genome-wide association studies have identified over 300 risk loci, known common variants and current genetic risk scores capture only part of disease liability and have limited ability to predict disease course or therapeutic outcomes. Environmental exposures acting across the life course are therefore likely to be substantial contributors of residual risk, yet mechanistic frameworks capable of integrating these diverse and time-varying influences remain incomplete. Epigenetic regulation provides a molecular interface through which genetic risk and environmental exposure converge, encoding durable yet environmentally responsive changes in gene regulation across immune and epithelial compartments. In this Review, we synthesize evidence from blood-based and tissue-based methylation studies to define reproducible regulatory signatures in inflammatory bowel disease, examine how the exposome shapes these landscapes, and evaluate emerging applications in diagnosis, prognosis and prediction of treatment response. We discuss how causal inference, multi-omics integration and single-cell technologies are refining interpretation and enabling mechanistically grounded stratification. Together, these advances position epigenetics as an important framework for understanding inflammatory bowel disease heterogeneity and informing clinical translation.
+
+---
+
+### Beyond cytokines in inflammatory bowel disease: targeting the epithelial microbiome-mitochondria-immune axis to restore metabolic homeostasis
+
+Added: 2026-11-18 | Source: [[Inbox/Papers/2026-11-18]]
+Toros Torossian, Elise Choufany, Karim S Echtay | Inflammatory Bowel Diseases | 2026-11-17
+[10.1093/ibd/izag237](https://doi.org/10.1093/ibd/izag237)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### The role of histologic remission as disease clearance: Emerging treat-to-target in pediatric ulcerative colitis.
+
+Added: 2026-11-18 | Source: [[Inbox/Papers/2026-11-18]]
+Kim YZ, Kim ES, Kim MJ | Journal of pediatric gastroenterology and nutrition | 2026-11-17
+[10.1002/jpn3.70685](https://doi.org/10.1002/jpn3.70685)
+
+> [!abstract]- Abstract
+> OBJECTIVES: While clinical and endoscopic remission (ER) are established therapeutic targets in ulcerative colitis (UC), endoscopic healing may not fully reflect residual microscopic inflammation. Histologic remission (HR) has been proposed as a deeper marker of disease control and a potential predictor of long-term outcomes. We evaluated whether HR predicts relapses in pediatric UC patients who achieved ER. METHODS: This multicenter retrospective cohort study included pediatric patients with UC (<18 years) who achieved ER (Mayo endoscopic subscore (MES) 0 or 1). HR was defined as a Nancy index score of 0. Patients were stratified into HR and non-HR groups. The primary outcome was clinical relapse, defined as a partial Mayo score ≥3, corticosteroid initiation, requiring treatment escalation, UC-related hospitalization, colectomy or death. Relapse-free survival was analyzed using Kaplan-Meier estimates and Cox proportional hazards models. RESULTS: Among 111 pediatric UC patients with ER, 35 (31.5%) achieved HR. Patients with HR showed significantly improved relapse-free survival than non-HR (log-rank p = 0.015). Multivariable Cox regression demonstrated that both ER (MES 0 vs. 1; hazard ratio 0.57, 95% confidence interval (CI) 0.28-0.94, p = 0.032) and HR (hazard ratio 0.39, 95% CI 0.17-0.91, p = 0.030) independently predicted reduced relapse risk. Notably, even among patients with ER, those with a Nancy index of 0 had superior relapse-free survival versus a score of 1 (p = 0.008). CONCLUSIONS: HR was achieved in only one-third of pediatric patients with UC with ER but was strongly associated with reduced relapse, supporting HR as a treatment target beyond ER.
+
+---
+
+### Intestinal ultrasound in the UK: current challenges and future perspectives.
+
+Added: 2026-11-18 | Source: [[Inbox/Papers/2026-11-18]]
+ElGendy K, Blad W, Grunshaw N | BMJ open gastroenterology | 2026-11-17
+[10.1136/bmjgast-2025-001849](https://doi.org/10.1136/bmjgast-2025-001849)
+
+---
+
+### The Effects of Pelvic Radiation on Ileal-Anal Pouches: A Systematic Review and Meta-Analysis.
+
+Added: 2026-11-18 | Source: [[Inbox/Papers/2026-11-18]]
+Quon S, Nguyen B | Journal of gastrointestinal cancer | 2026-11-17
+[10.1007/s12029-026-01642-4](https://doi.org/10.1007/s12029-026-01642-4)
+
+> [!abstract]- Abstract
+> Restorative proctocolectomy with ileal pouch-anal anastomosis (IPAA) is the gold-standard treatment for ulcerative colitis and familial adenomatous polyposis. Pelvic radiation for co-existing malignancies has been associated with pouch complications, yet guidance is still limited. This review synthesized current evidence on effects of pelvic radiation in patients with IPAA. A systematic search of Embase, MEDLINE, and Scopus was conducted in February 2025 using IPAA and pelvic-radiation terms. Eligible studies included patients who underwent IPAA and received pelvic radiation before or after surgery, and reported a pouch-related clinical outcome. Twelve studies (2004-2024) met inclusion criteria, comprising 101 patients who received radiation (83 external beam radiation therapy [EBRT], 18 brachytherapy). The pooled pouchitis rate was 28% (95% CI, 24%-34%). Complications were more common when radiation was delivered after IPAA than before: pouchitis occurred in 53.7% versus 7.7%, and pouch failure in 39.0% versus 3.8%. Brachytherapy was associated with numerically lower pouchitis (16.7% versus 25.3%) and pouch failure (11.1% versus 18.1%) rates than EBRT; however, differences were not statistically significant. Pelvic radiation in patients with IPAA is associated with adverse outcomes. Radiation timing and modality should be considered when balancing oncologic benefit against pouch function.
+
+---
+
+### Faecal calprotectin as a biomarker in patients with hidradenitis suppurativa: A narrative review.
+
+Added: 2026-11-17 | Source: [[Inbox/Papers/2026-11-17]]
+Syyli N, Pasternack R, Kluger N | Annales de dermatologie et de venereologie | 2026-11-16
+[10.1016/j.annder.2026.103526](https://doi.org/10.1016/j.annder.2026.103526)
+
+> [!abstract]- Abstract
+> BACKGROUND: Hidradenitis suppurativa (HS) is a chronic inflammatory skin disease characterized by painful nodules, abscesses, and draining tunnels, typically affecting intertriginous areas. HS is associated with inflammatory bowel disease (IBD). Faecal calprotectin (FC) is a non-invasive biomarker of intestinal inflammation widely used in the diagnosis and monitoring of IBD. However, the role of FC as a screening tool for IBD in HS patients remains unclear. OBJECTIVE: To determine whether FC levels are elevated in HS patients without IBD and to evaluate FC as a potential screening tool for IBD in HS patients. METHODS: A narrative literature review was conducted on five studies published within the last five years. RESULTS: Available evidence suggests that FC levels in HS patients without IBD do not appear consistently elevated. FC demonstrated good diagnostic accuracy for identifying IBD in HS patients, particularly those with gastrointestinal symptoms. CONCLUSION: FC appears to be a useful non-invasive tool for detecting IBD in HS patients with gastrointestinal symptoms. Routine FC screening for all HS patients cannot currently be recommended, and further studies are needed to evaluate its potential use in all HS patients.
+
+---
+
+### Chang-Yan-Ning Granules Attenuates Colitis-Associated Intestinal Barrier Damage by Acting on SSTR1 to Suppress Inflammatory Responses.
+
+Added: 2026-11-17 | Source: [[Inbox/Papers/2026-11-17]]
+Zhou Y, Zhu M, Wang Y | Journal of ethnopharmacology | 2026-11-16
+[10.1016/j.jep.2026.122669](https://doi.org/10.1016/j.jep.2026.122669)
+
+> [!abstract]- Abstract
+> ETHNOPHARMACOLOGICAL RELEVANCE: Chang-Yan-Ning Granules (CYN) is a traditional Chinese herbal formula widely used in the clinical management of ulcerative colitis (UC). However, its molecular mechanisms of action, particularly with respect to intestinal barrier protection, remain incompletely understood. AIM OF THE STUDY: This study aimed to systematically investigate the effects and underlying mechanisms of CYN in colitis, with a focus on identifying its functional molecular targets and bioactive constituents. METHODS: A dextran sulfate sodium (DSS)-induced acute colitis mouse model was established to evaluate the in vivo efficacy of CYN. Integrated approaches combining RNA sequencing, network pharmacology prediction, chemical profiling, and public database mining were employed to predict candidate targets. Multi-scale in vitro and vivo validation was performed using THP-1 co-cultured intestinal epithelial cells, mouse colonic organoids, and a zebrafish model of UC. Somatostatin receptor 1 (SSTR1) functional validation was conducted via siRNA-mediated knockdown. RESULTS: CYN treatment reduced disease activity index (DAI) scores, partially restored colonic length, preserved colonic crypt architecture, and increased occludin expression in DSS-treated mice. Across the cell co-culture and colonic organoid models, CYN suppressed inflammatory responses and preserved epithelial barrier integrity, as indicated by reduced TNF-α and IL-6 levels and improved expression or junctional distribution of occludin and ZO-1. In zebrafish, CYN reduced intestinal neutrophil accumulation and ameliorated model-associated alterations in goblet cells and intestinal morphology. Transcriptomic and network pharmacology analyses revealed enrichment of inflammation-related pathways and identified SSTR1 as a candidate mediator associated with the protective effects of CYN. Rutin and rosmarinic acid (RA), two blood-absorbed constituents of CYN, exhibited barrier-protective and anti-inflammatory activities. Drug affinity responsive target stability (DARTS) and molecular docking analyses provided complementary evidence supporting potential interactions between rutin or RA and SSTR1. The protective effects of CYN and both constituents were markedly attenuated following SSTR1 knockdown. Further pathway analysis revealed reduced MEK phosphorylation following treatment with CYN and its candidate active constituents, whereas no significant changes were detected in ERK, AKT, or STAT3 under the conditions examined. CONCLUSION: CYN alleviates experimental colitis and preserves intestinal barrier integrity. Rutin and RA were identified as blood-absorbed constituents of CYN, may contribute to its barrier-protective and anti-inflammatory effects. Functional knockdown experiments, together with DARTS and molecular docking analyses, support SSTR1 as a potential mediator associated with the protective effects of CYN and its bioactive constituents, although direct target engagement and the precise causal relationship remain to be established. The observed reduction in MEK phosphorylation suggests a possible association between MEK-related signaling and the protective effects of CYN. These findings provide a basis for further elucidating the pharmacological effects of CYN in UC and highlight the potential relevance of SSTR1-associated signaling to intestinal barrier protection.
+
+---
+
+### Beyond specificity: growing evidence from validation of CEUS LI-RADS v2017 and proposed revisions
+
+Added: 2026-11-17 | Source: [[Inbox/Papers/2026-11-17]]
+Mengjiao Zhu, Zhixian Zhu, SiZe Wu | Abdominal Radiology | 2026-11-17
+[10.1007/s00261-026-05877-4](https://doi.org/10.1007/s00261-026-05877-4)
+
+---
+
+### Mechanistic interactions between inflammatory bowel disease and obstructive sleep apnea.
+
+Added: 2026-11-16 | Source: [[Inbox/Papers/2026-11-16]]
+Sawant H, Khalyfa A, Borthakur A | Sleep medicine reviews | 2026-12-01
+[10.1016/j.smrv.2026.102383](https://doi.org/10.1016/j.smrv.2026.102383)
+
+> [!abstract]- Abstract
+> Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is increasingly recognized as being associated with obstructive sleep apnea (OSA). Recent cohort studies and meta-analyses identify IBD as an independent risk factor for OSA, supporting the need for OSA screening in patients with IBD and management of modifiable risk factors. However, these associations come primarily from observational studies with virtually no confirmatory mechanistic studies. Further, the available clinical and experimental evidence of an association between OSA and IBD is highly heterogeneous and comes from multidisciplinary sources, suggesting that the association may reflect multiple shared biological mechanisms rather than simple disease coexistence. IBD-associated inflammation, epithelial barrier dysfunction, immune dysregulation, gut dysbiosis, and OSA-associated intermittent hypoxia, oxidative stress, immune activation, gut barrier dysfunction, and gut dysbiosis appear to be the key reciprocal processes establishing a self-reinforcing cycle that links intestinal and respiratory pathophysiology. This theoretical review synthesizes multidisciplinary heterogeneous evidence across clinical, experimental, and mechanistic studies to develop the hypothesis-generating Gut Barrier-Microbiota-Immune-Hypoxia (GBMIH) framework. This hypothesis-generating systems theory highlights intestinal barrier disruption, dysbiosis, immune activation, and intermittent hypoxia as interconnected biological nodes that may mediate this bidirectional relationship and define future biomarker and therapeutic development.
+
+---
+
+### Microbiota transplant therapy improves ulcerative colitis symptoms independent of donor engraftment in a pilot randomized placebo-controlled trial
+
+Added: 2026-11-15 | Source: [[Inbox/Papers/2026-11-15]]
+Daphne Moutsoglou, William A Nickols, Byron P Vaughn | Inflammatory Bowel Diseases | 2026-11-14
+[10.1093/ibd/izag236](https://doi.org/10.1093/ibd/izag236)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
 ### Primary sclerosing cholangitis: epidemiology, risk factors, pathophysiology, clinical features, diagnosis, and management.
 
 Added: 2026-11-23 | Source: [[Inbox/Papers/2026-11-23]]
@@ -4491,6 +4821,68 @@ Cameron A. Beeche, Joonghyun Kim, Walter R. Witschey | npj Digital Medicine | 20
 ---
 
 # AI
+
+### Clinical AI agents require oversight beyond answer accuracy
+
+Added: 2026-11-28 | Source: [[Inbox/Papers/2026-11-28]]
+Vera Sorin, Eyal Klang | npj Digital Medicine | 2026-11-28
+[10.1038/s41746-026-03559-5](https://doi.org/10.1038/s41746-026-03559-5)
+
+---
+
+### Optimizing Human-Artificial Intelligence Interaction in Diagnostic Radiology
+
+Added: 2026-11-26 | Source: [[Inbox/Papers/2026-11-26]]
+Surbhi Raichandani | American Journal of Roentgenology | 2026-11-25
+[10.2214/ajr.26.36234](https://doi.org/10.2214/ajr.26.36234)
+
+---
+
+### Author Correction: On-premise medical AI agents for reliable clinical decision-making
+
+Added: 2026-11-26 | Source: [[Inbox/Papers/2026-11-26]]
+Li Zhang, Georg Wölflein, Jakob Nikolas Kather | Nature Medicine | 2026-11-25
+[10.1038/s41591-026-04822-8](https://doi.org/10.1038/s41591-026-04822-8)
+
+---
+
+### CASCADE is an agentic AI framework for trustworthy biomarker discovery in precision oncology.
+
+Added: 2026-11-22 | Source: [[Inbox/Papers/2026-11-22]]
+Yaacov A, Gillis R, Asna N | iScience | 2026-12-22
+[10.1016/j.isci.2026.118246](https://doi.org/10.1016/j.isci.2026.118246)
+
+> [!abstract]- Abstract
+> Autonomous AI agents can now run end-to-end scientific analyses, yet no general method ensures those analyses are correct, and one upstream error can propagate across hundreds of downstream results at machine speed. We present CASCADE, an agentic validation framework built on mandatory, quantitatively gated analytical steps. Its central principle, specification-implementation separation, fixes what must be validated and to what standard while leaving how to the agent, so conclusions depend on the protocol rather than the model executing it. Every analysis is preserved as human-readable code with a complete decision log. Derived from a ∼25,000-patient clinical cancer genomics cohort and applied unmodified across three settings (13,424 patients), CASCADE recovered established signal, reported insufficient power instead of a false result where data were inadequate, and reversed a clinically consequential artifact (hazard ratio 0.84, corrected to 1.25). Findings were replicated in two independent multi-institutional cohorts, and three AI systems reproduced them with high fidelity.
+
+---
+
+### Buy the Workflow, Not the Algorithm: When Should Radiology Pay for Artificial Intelligence?
+
+Added: 2026-11-19 | Source: [[Inbox/Papers/2026-11-19]]
+Julius Chapiro | American Journal of Roentgenology | 2026-11-18
+[10.2214/ajr.26.36201](https://doi.org/10.2214/ajr.26.36201)
+
+---
+
+### Multicenter evaluation of radiomics and multimodal artificial intelligence for colorectal cancer diagnosis and survival prediction
+
+Added: 2026-11-19 | Source: [[Inbox/Papers/2026-11-19]]
+Yawen Cao, Ketong Wu, Cheng Li | npj Digital Medicine | 2026-11-19
+[10.1038/s41746-026-03434-3](https://doi.org/10.1038/s41746-026-03434-3)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Bias and equity in large language model-based applications for health care: a scoping review
+
+Added: 2026-11-19 | Source: [[Inbox/Papers/2026-11-19]]
+Jingchi Liao, Huitao Li, Nan Liu | The Lancet Digital Health | 2026-11-01
+[10.1016/j.landig.2026.101112](https://doi.org/10.1016/j.landig.2026.101112)
+
+---
 
 ### RadStructAgent: agentic structuring of free-text chest X-ray reports with small language models.
 
