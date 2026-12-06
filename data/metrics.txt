@@ -150,3 +150,4 @@
 2026-12-03 new=55 must=12 skim=24 archive=19 thr_must=0.955289 thr_skim=0.918028
 2026-12-04 new=36 must=7 skim=20 archive=9 thr_must=0.955421 thr_skim=0.918287
 2026-12-05 new=28 must=7 skim=13 archive=8 thr_must=0.955520 thr_skim=0.918435
+2026-12-06 new=5 must=4 skim=1 archive=0 thr_must=0.955600 thr_skim=0.918511
