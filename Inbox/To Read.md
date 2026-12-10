@@ -3507,6 +3507,69 @@ Jie Feng | American Journal of Roentgenology | 2026-05-20
 
 # IBD
 
+### Non-invasive monitoring in inflammatory bowel disease.
+
+Added: 2026-12-03 | Source: [[Inbox/Papers/2026-12-03]]
+Bezzio C, Faggiani I, Allocca M | Journal of Crohn's & colitis | 2026-12-01
+[10.1093/ecco-jcc/jjag158](https://doi.org/10.1093/ecco-jcc/jjag158)
+
+> [!abstract]- Abstract
+> Non-invasive monitoring has become central to contemporary inflammatory bowel disease (IBD) care, reflecting the chronic, relapsing nature of Crohn's disease and ulcerative colitis and the need for sustained disease control. As management shifts towards a more patient-centered approach, reducing monitoring burden while maintaining tight inflammatory control and preventing cumulative bowel damage is a key priority. In clinical practice, non-invasive monitoring relies on an integrated framework combining cross-sectional imaging, particularly intestinal ultrasound (IUS) and magnetic resonance enterography (MRE), with biomarkers such as fecal calprotectin and C-reactive protein. Although therapeutic decisions remain largely anchored to endoscopy, this paradigm is evolving. While Crohn's disease is well established as a transmural condition, emerging evidence suggests that ulcerative colitis may also extend beyond the mucosa. Inflammation in IBD cannot be fully characterized by luminal assessment alone, as it may involve deeper bowel layers and complications not captured by endoscopy. Cross-sectional imaging provides a more comprehensive evaluation of disease activity and complications while enabling repeated, less invasive assessment. IUS and MRE should be considered complementary tools, with their selection guided by clinical context and availability. This review summarizes the evidence supporting IUS and MRE for non-invasive monitoring in IBD, focusing on routine assessment, early treatment response, complications, and postoperative recurrence. Particular emphasis is placed on IUS as a point-of-care modality. We also discuss integration into clinical pathways and emerging developments such as radiomics and artificial intelligence, which may further support personalized monitoring strategies.
+
+---
+
+### Molecular and risk stratification in inflammatory bowel diseases: from biomarkers to precision medicine.
+
+Added: 2026-12-03 | Source: [[Inbox/Papers/2026-12-03]]
+Fousekis F, Neurath MF, Atreya R | Journal of Crohn's & colitis | 2026-12-01
+[10.1093/ecco-jcc/jjag164](https://doi.org/10.1093/ecco-jcc/jjag164)
+
+> [!abstract]- Abstract
+> Inflammatory bowel diseases (IBD), comprising Crohn's disease and ulcerative colitis, are characterized by clinical and biological heterogeneity, resulting in substantial variability in disease progression and response to therapy. Current treatment strategies rely largely on clinical features and trial-and-error therapeutic approaches, which may delay effective disease control and expose patients to unnecessary treatments. Risk stratification has therefore emerged as a central concept in IBD management, aiming to identify patients at risk for aggressive disease, complications, or poor therapeutic response, guiding individualized treatment selection. This narrative review summarizes current and emerging approaches to molecular and risk stratification in IBD. We discuss established biomarkers used in clinical practice, including C-reactive protein, fecal calprotectin, serologic immune markers, pharmacokinetic parameters, and genetic variants associated with disease prognosis and therapeutic response, as well as emerging microbiome-based markers. Advances in molecular profiling-including genomics, epigenetics, transcriptomics, proteomics, metabolomics, and functional microbiome data-have identified distinct molecular signatures and immune endotypes underlying IBD heterogeneity. Moreover, artificial intelligence and machine-learning approaches are increasingly being used to integrate clinical and molecular data, improving prediction of disease course and treatment outcomes. Although most molecular and multi-omics stratification tools remain investigational and require prospective validation and standardization, accumulating evidence highlights their potential for clinical application. Their translation into practice may enable precision medicine in IBD, improving treatment selection, long-term outcomes, and quality of life of IBD patients.
+
+---
+
+### Molecular landscape of inflammatory bowel disease: From molecular mechanisms to emerging pharmacological strategies.
+
+Added: 2026-12-01 | Source: [[Inbox/Papers/2026-12-01]]
+Ripa JD, Yeshi K, Wangchuk P | European journal of pharmacology | 2027-01-10
+[10.1016/j.ejphar.2026.179578](https://doi.org/10.1016/j.ejphar.2026.179578)
+
+> [!abstract]- Abstract
+> Inflammatory bowel disease (IBD) is a chronic inflammatory condition of the gastrointestinal tract, broadly classified into ulcerative colitis and Crohn's disease, that affects millions of people worldwide. Despite significant advances in therapeutic options, including biologics, small-molecule drugs, and microbiota-targeted therapies, the aetiology of IBD remains incompletely understood. There is currently no curative treatment, and many patients experience suboptimal responses or severe treatment-related adverse effects. Increasing evidence suggests that IBD results from a complex interplay of genetic susceptibility, impaired epithelial barrier integrity, dysregulation of innate and adaptive immune responses and altered host-microbiome interactions. These disruptions trigger key inflammatory pathways and receptors, such as TNF receptors and IL-23R signalling, which sustain intestinal inflammation and contribute to disease severity and therapeutic resistance. This review summarizes current understanding of IBD pathogenesis and highlights both established and emerging molecular targets. It also critically evaluates recent advances in drug discovery and targeted delivery strategies. By integrating mechanistic insights with translational approaches, this review aims to support the development of more effective, mechanism-driven, and personalised therapies for IBD.
+
+---
+
+### Letter: Advanced Therapies in Early Inflammatory Bowel Disease—Reduction in Admissions but Not Surgeries?
+
+Added: 2026-12-01 | Source: [[Inbox/Papers/2026-12-01]]
+Sahan Withanage, Neel Heerasing | Alimentary Pharmacology &amp; Therapeutics | 2026-12-01
+[10.1111/apt.71127](https://doi.org/10.1111/apt.71127)
+
+---
+
+### The Endoscopic Pouch Score is Responsive to Changes in Remission Status among Patients with Inflammatory Conditions of the Pouch.
+
+Added: 2026-12-01 | Source: [[Inbox/Papers/2026-12-01]]
+Barnes EL, Raffals L, Herfarth HH | The American journal of gastroenterology | 2026-12-01
+[10.14309/ajg.0000000000004274](https://doi.org/10.14309/ajg.0000000000004274)
+
+> [!abstract]- Abstract
+> OBJECTIVES: Reliable, objective assessments of patients with inflammatory conditions of the pouch remain a critical need. We sought to evaluate the association of the Endoscopic Pouch Score (EPS) with disease activity and assess responsiveness to change in disease states in a longitudinal cohort of prospectively recruited patients with inflammatory conditions of the pouch. METHODS: We evaluated patients who underwent pouchoscopy in A Prospective Registry for the Study of Outcomes and Predictors of Pouchitis and Pouch-Related Disorders (PROP-RD). EPS scores were compared with disease activity as defined by the modified Pouchitis Disease Activity Index (mPDAI). We further assessed the responsiveness of the EPS to changes in disease state and established a threshold value for distinguishing active disease. RESULTS: We identified 345 pouchoscopies among 280 patients, with 62% of patients having Crohn's-like disease of the pouch. When assessing the relationship between EPS and remission (mPDAI ≤4), patients with active disease had a significantly higher EPS than those in remission (10 vs. 3, P<0.001). Among patients with longitudinal follow-up, those with active disease at enrollment who went into remission demonstrated the greatest change over time (adjusted mean decrease in EPS of 7.1, 95% CI: -10.7 to -3.4). A threshold of 4 (where EPS <4 indicates remission) had an AUC of 0.80 (95% CI 0.75-0.85). CONCLUSION: These data indicate that the EPS is valid, reliable, and responsive to changes in disease state and is a viable method of endoscopic assessment in clinical practice and research settings among patients with inflammatory conditions of the pouch.
+
+---
+
+### Targeting phosphodiesterase 4 in inflammatory bowel disease: from inflammation to fibrosis
+
+Added: 2026-12-01 | Source: [[Inbox/Papers/2026-12-01]]
+Fabrizio Fanizzi, Ferdinando D’Amico, Silvio Danese | Journal of Crohn's and Colitis | 2026-11-30
+[10.1093/ecco-jcc/jjag163](https://doi.org/10.1093/ecco-jcc/jjag163)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
 ### GLP-1 Receptor Agonists in Crohn's Disease: a Scoping Review of Reported Mechanisms and Clinical Evidence.
 
 Added: 2026-11-30 | Source: [[Inbox/Papers/2026-11-30]]
@@ -4821,6 +4884,25 @@ Cameron A. Beeche, Joonghyun Kim, Walter R. Witschey | npj Digital Medicine | 20
 ---
 
 # AI
+
+### Toward truly agentic radiology AI: A multimodal architecture framework and differentiated implementation roadmap.
+
+Added: 2026-12-01 | Source: [[Inbox/Papers/2026-12-01]]
+Irene Lee TL, Viswanathan VS, Harri PA | European journal of radiology | 2027-01-01
+[10.1016/j.ejrad.2026.113318](https://doi.org/10.1016/j.ejrad.2026.113318)
+
+> [!abstract]- Abstract
+> Agentic artificial intelligence(AI) represents a structural transition from task-specific tools to autonomous systems capable of goal-oriented, multi-step reasoning. However, translating this potential into radiology requires a fundamental shift from text-dominated architectures to avision-first approachthat engages the specialty's diagnostic core. In this paper, we characterize the multimodal challenge distinguishing radiology from text-centric domains, where high-dimensional images serve as the primary diagnostic substrate rather than supplementary data. We reviewthree image-text coupling architectures, their clinical capabilities, limitations, and deployment feasibility. These include output-level coupling through sequential image-text pipelines, representation-level coupling through contrastive aligned dual encoders, and token-level coupling through generative vision-language models. To guide development, we introduce afive-level taxonomy of autonomy(Levels 1-5), establishing clear validation checkpoints and regulatory expectations for increasing machine independence, from text-based workflow automation to fully autonomous closed-loop systems. We emphasize that interoperability via standardized protocols, includingDICOMweb, HL7-FHIR, Model Context Protocol (MCP), and Agent2Agent (A2A), is as critical as the AI models themselves. Finally, we address critical implementation guardrails, including mitigatingalgorithmic hallucinations, defending againstadversarial prompt injection, and preserving human diagnostic proficiency amidst the risk of AI-induced skill decay. This comprehensive roadmap provides a structured path for integrating autonomous visual reasoning into modern medical imaging environments.
+
+---
+
+### Knowledge-grounded artificial intelligence guides personalized practice in medical examination preparation
+
+Added: 2026-12-01 | Source: [[Inbox/Papers/2026-12-01]]
+Lizong Deng, Luming Chen, Jin Xu | npj Digital Medicine | 2026-11-30
+[10.1038/s41746-026-03522-4](https://doi.org/10.1038/s41746-026-03522-4)
+
+---
 
 ### Clinical AI agents require oversight beyond answer accuracy
 
