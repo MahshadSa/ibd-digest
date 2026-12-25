@@ -2,11 +2,17 @@ import html
 import json
 import logging
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date
+from http.client import HTTPException
 
 logger = logging.getLogger(__name__)
+
+CROSSREF_TIMEOUT = 60
+CROSSREF_RETRY_DELAYS = (5, 15)
 
 # (source_label, issn, display_name)
 _CROSSREF_JOURNALS: list[tuple[str, str, str]] = [
@@ -80,13 +86,27 @@ def _parse_crossref_item(item: dict, source_label: str, journal_name: str) -> di
     }
 
 
+def _get_json(req: urllib.request.Request) -> dict:
+    for delay in (*CROSSREF_RETRY_DELAYS, None):
+        try:
+            with urllib.request.urlopen(req, timeout=CROSSREF_TIMEOUT) as resp:
+                return json.loads(resp.read())
+        except (OSError, HTTPException) as exc:
+            # 4xx other than 429 is a wrong ISSN or request, not an outage
+            if isinstance(exc, urllib.error.HTTPError) and exc.code < 500 and exc.code != 429:
+                raise
+            if delay is None:
+                raise ConnectionError(f"Crossref unavailable: {exc}") from exc
+            logger.warning("Crossref request failed (%s), retrying in %d s", exc, delay)
+            time.sleep(delay)
+
+
 def _fetch_crossref(issn: str, email: str, source_label: str, journal_name: str, rows: int = 50) -> list[dict]:
     params = urllib.parse.urlencode({"sort": "published", "order": "desc", "rows": rows, "mailto": email})
     url = f"https://api.crossref.org/journals/{issn}/works?{params}"
     logger.info("Fetching Crossref: %s", journal_name)
     req = urllib.request.Request(url, headers={"User-Agent": f"IBD-Digest/1.0 (mailto:{email})"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read())
+    data = _get_json(req)
     items = data.get("message", {}).get("items", [])
     papers = [p for item in items if (p := _parse_crossref_item(item, source_label, journal_name))]
     logger.info("Parsed %d papers from %s", len(papers), journal_name)
@@ -94,8 +114,19 @@ def _fetch_crossref(issn: str, email: str, source_label: str, journal_name: str,
 
 
 def fetch_all_journals(email: str) -> list[dict]:
-    """Fetch recent papers from all journals in _CROSSREF_JOURNALS via Crossref."""
+    """Fetch recent papers from all journals, skipping any Crossref cannot serve today."""
     papers: list[dict] = []
+    skipped: list[str] = []
     for source_label, issn, journal_name in _CROSSREF_JOURNALS:
-        papers.extend(_fetch_crossref(issn, email, source_label, journal_name))
+        try:
+            papers.extend(_fetch_crossref(issn, email, source_label, journal_name))
+        except ConnectionError as exc:
+            # Safe to skip: unfetched DOIs never enter the seen list, so the
+            # next run's 50-paper pull picks them up.
+            logger.warning("Skipping %s: %s", journal_name, exc)
+            skipped.append(journal_name)
+    if len(skipped) == len(_CROSSREF_JOURNALS):
+        raise ConnectionError("Crossref unavailable for every journal")
+    if skipped:
+        logger.warning("Skipped %d journal(s): %s", len(skipped), ", ".join(skipped))
     return papers

@@ -39,13 +39,13 @@ jobs:
           python -c "from transformers import AutoModel, AutoTokenizer; AutoTokenizer.from_pretrained('allenai/specter2_base'); AutoModel.from_pretrained('allenai/specter2_base')"
           du -sh ~/.cache/huggingface/hub
 
-      # days_back=3 overlaps fetch windows so a failed run self-heals on the
+      # days_back=7 overlaps fetch windows so a failed run self-heals on the
       # next one; the seen-DOI list makes the overlap free.
       - name: Fetch papers
         env:
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
-        run: python -m src.fetch 3
+        run: python -m src.fetch 7
 
       # Feedback loop: checked Relevant boxes in all digests become corpus
       # notes, which the rebuild step below embeds. Must run before the rebuild.
