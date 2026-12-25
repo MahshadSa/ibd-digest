@@ -3507,6 +3507,66 @@ Jie Feng | American Journal of Roentgenology | 2026-05-20
 
 # IBD
 
+### ECCO Topical Review on Extremes of Body Mass Index in Inflammatory Bowel Disease: Assessment and Management
+
+Added: 2026-12-09 | Source: [[Inbox/Papers/2026-12-09]]
+Chen Sarbagili-Shabat, Bram Verstockt, Glen Doherty | Journal of Crohn's and Colitis | 2026-12-09
+[10.1093/ecco-jcc/jjag176](https://doi.org/10.1093/ecco-jcc/jjag176)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Editorial: Beyond Treatment Escalation—Identifying Who Needs More and Who Needs Less in Inflammatory Bowel Disease
+
+Added: 2026-12-09 | Source: [[Inbox/Papers/2026-12-09]]
+Sinwook Ahn, Sang‐Bum Kang | Alimentary Pharmacology &amp; Therapeutics | 2026-12-09
+[10.1111/apt.71142](https://doi.org/10.1111/apt.71142)
+
+---
+
+### Machine-Learning Based Stratification Identifies Treatment Trajectory Subtypes and Unmet Need in Inflammatory Bowel Diseases.
+
+Added: 2026-12-08 | Source: [[Inbox/Papers/2026-12-08]]
+Xiong X, Cai E, Ananthakrishnan AN | Alimentary pharmacology & therapeutics | 2026-12-06
+[10.1111/apt.71132](https://doi.org/10.1111/apt.71132)
+
+> [!abstract]- Abstract
+> INTRODUCTION: Crohn's disease (CD) and ulcerative colitis (UC) are heterogeneous diseases but there have been limited unstructured examinations of real-world trajectories to define unmet needs and biologic basis of this heterogeneity. METHODS: We used a multi-institution electronic health record cohort of patients with CD or UC in the United States. Cases were defined using a validated algorithm. Mixture Markov (MM) models were applied to identify disease trajectory clusters based on longitudinal medication sequences with up to 6 years of follow-up. To address temporal heterogeneity in available medication options, patients were stratified by the year of their first prescription. We compared polygenic risk score as well as microbial profiles across the different groups. RESULTS: Our final cohort included 4899 patients with CD and 5378 with UC. ML-based clustering revealed five distinct trajectory clusters in CD. In both diseases, those with mild, non-progressive disease maintained on aminosalicylates represented the largest patient fraction (28% of CD, 58% of UC). However, 28% of patients with CD represented multi-switchers who had high rates of change across multiple advanced therapies. This cluster had the highest rate of steroid use, hospitalization, and surgery. In UC, 13% of patients had failure of multiple AT. In exploratory analysis, we observed genetic and microbial differences between those with milder and severe disease. CONCLUSIONS: Our analysis using machine-learning algorithms highlights the real-world heterogeneity of patients with IBD. There is a refractory population comprising approximately one-quarter of patients with CD and one-sixth of UC who are refractory to multiple existing advanced therapies.
+
+---
+
+### Real-world achievement of deep remission and barriers to its attainment in inflammatory bowel disease: A single-center prospective cohort study.
+
+Added: 2026-12-06 | Source: [[Inbox/Papers/2026-12-06]]
+Harindranath S, Desai D, Mehendale S | Indian journal of gastroenterology : official journal of the Indian Society of Gastroenterology | 2026-12-05
+[10.1007/s12664-026-02095-0](https://doi.org/10.1007/s12664-026-02095-0)
+
+> [!abstract]- Abstract
+> BACKGROUND: In inflammatory bowel disease (IBD), disease progression continues due to sub-clinical inflammation. Treat-to-target (T2T) strategy aims to overcome this. Real-world data on the achievement of deep remission remains limited. METHODS: This prospective observational cohort study enrolled consecutive adults with ulcerative colitis (UC) or Crohn's disease (CD) from May 2024 to April 2025. Data on demographics, disease activity (clinical, biomarker, endoscopic and radiologic) and treatment were collected at baseline and at three, six and 12 months. The primary outcome was the proportion achieving deep remission (composite clinical and endoscopic/radiologic remission). Secondary outcomes included patient-, physician- and disease-related factors precluding its achievement. RESULTS: Of 266 patients (149 UC, 117 CD), clinical remission occurred in 79.8% in UC and 67% in CD. Combined clinical and endoscopic remission was lower: UC 41.6%, CD 22.2%; 33% achieved deep remission. UC diagnosis (adjusted odds ratio [aOR] 2.9, p = 0.002) and biologic use (aOR 3.69, p = 0.005) were associated with deep remission, though model discrimination was only modest (AUROC 0.65). Failure to achieve deep remission was due to patient (41%), physician (30.8%) and disease (28%) factors. Cost was higher among those achieving deep remission (UC = Indian Rupees [INR] 22,500 vs. 10,000; CD = INR 16,400 vs. 12,650). In an exploratory cost analysis, the cost per additional patient achieving deep remission was INR 61,565 vs. INR 55,860 for standard care (incremental cost-effectiveness ratio [ICER] INR 5705 per additional success). CONCLUSION: Achieving deep remission remains sub-optimal in real-world practice. Disease diagnosis (UC) and use of advanced therapies favor its achievement. Addressing physician- and patient-related barriers is crucial to improve outcomes.
+
+---
+
+### The epidemiology burden and management of inflammatory bowel diseases: a decade of insights from the epi-IIRN nationwide cohort
+
+Added: 2026-12-05 | Source: [[Inbox/Papers/2026-12-05]]
+Ohad Atia, Gili Focht, Dan Turner | Journal of Crohn's and Colitis | 2026-12-04
+[10.1093/ecco-jcc/jjag202](https://doi.org/10.1093/ecco-jcc/jjag202)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Letter: Advanced Therapies in Early Inflammatory Bowel Disease—Reduction in Admissions but Not Surgeries? Authors' Reply
+
+Added: 2026-12-05 | Source: [[Inbox/Papers/2026-12-05]]
+María Chaparro, Ana Garre, Javier P. Gisbert | Alimentary Pharmacology &amp; Therapeutics | 2026-12-04
+[10.1111/apt.71128](https://doi.org/10.1111/apt.71128)
+
+---
+
 ### Non-invasive monitoring in inflammatory bowel disease.
 
 Added: 2026-12-03 | Source: [[Inbox/Papers/2026-12-03]]
@@ -4884,6 +4944,106 @@ Cameron A. Beeche, Joonghyun Kim, Walter R. Witschey | npj Digital Medicine | 20
 ---
 
 # AI
+
+### A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial
+
+Added: 2026-12-09 | Source: [[Inbox/Papers/2026-12-09]]
+Haichao Chen, Songchi Zhou, Tien Yin Wong | Nature Medicine | 2026-12-09
+[10.1038/s41591-026-04765-0](https://doi.org/10.1038/s41591-026-04765-0)
+
+---
+
+### Large language models meet biomedical knowledge graphs for therapeutic prioritization
+
+Added: 2026-12-09 | Source: [[Inbox/Papers/2026-12-09]]
+Chih-Hsuan Wei, Chi-Ping Day, Zhiyong Lu | npj Digital Medicine | 2026-12-09
+[10.1038/s41746-026-03478-5](https://doi.org/10.1038/s41746-026-03478-5)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### Diagnostic performance of different medical imaging modalities and artificial intelligence-based models in diagnosing bone metastases from prostate cancer: a systematic review and network meta-analysis of diagnostic efficacy
+
+Added: 2026-12-08 | Source: [[Inbox/Papers/2026-12-08]]
+Hao Li, Beiqi Gong, Wenyu Shi | Abdominal Radiology | 2026-12-07
+[10.1007/s00261-026-05912-4](https://doi.org/10.1007/s00261-026-05912-4)
+
+---
+
+### People, records, and pipelines: rethinking clinical AI monitoring
+
+Added: 2026-12-08 | Source: [[Inbox/Papers/2026-12-08]]
+Eptehal Nashnoush, Benjamin Fine, Mohamed Abdalla | npj Digital Medicine | 2026-12-06
+[10.1038/s41746-026-03550-0](https://doi.org/10.1038/s41746-026-03550-0)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
+### LLM-assisted writing deserves empirical evaluation
+
+Added: 2026-12-08 | Source: [[Inbox/Papers/2026-12-08]]
+Xuan Zhong Feng, Yi Lin, Yifan Peng | npj Digital Medicine | 2026-12-08
+[10.1038/s41746-026-03556-8](https://doi.org/10.1038/s41746-026-03556-8)
+
+---
+
+### Automated disease activity assessment in systemic lupus erythematosus using privacy-preserving large language models
+
+Added: 2026-12-08 | Source: [[Inbox/Papers/2026-12-08]]
+Danting Zhang, Renee L. Leung, Desmond Yat-Hin Yap | npj Digital Medicine | 2026-12-07
+[10.1038/s41746-026-03486-5](https://doi.org/10.1038/s41746-026-03486-5)
+
+> [!abstract]- Abstract
+> ABSTRACT
+
+---
+
+### Artificial intelligence for clinically significant prostate cancer detection: a modality-specific meta-analysis of MRI reader workflows and emerging ultrasound applications
+
+Added: 2026-12-06 | Source: [[Inbox/Papers/2026-12-06]]
+Haowen Wu, Wei Zhang, Qiang Dong | European Radiology | 2026-12-05
+[10.1007/s00330-026-13138-7](https://doi.org/10.1007/s00330-026-13138-7)
+
+---
+
+### Evaluation of fine-tuned open-weight large language models for report-level risk triage using the maximum TI-RADS category from free-text thyroid ultrasound reports
+
+Added: 2026-12-05 | Source: [[Inbox/Papers/2026-12-05]]
+Wei Li, Lanlan Zhang, Hongtao Xu | European Radiology | 2026-12-04
+[10.1007/s00330-026-13074-6](https://doi.org/10.1007/s00330-026-13074-6)
+
+---
+
+### Rethinking clinical workflows before AI
+
+Added: 2026-12-05 | Source: [[Inbox/Papers/2026-12-05]]
+Yuhe Ke, Liyuan Jin, Nan Liu | npj Digital Medicine | 2026-12-04
+[10.1038/s41746-026-03560-y](https://doi.org/10.1038/s41746-026-03560-y)
+
+---
+
+### Is medicine ready for agentic AI?
+
+Added: 2026-12-04 | Source: [[Inbox/Papers/2026-12-04]]
+David Adam | Nature Medicine | 2026-12-03
+[10.1038/s41591-026-04795-8](https://doi.org/10.1038/s41591-026-04795-8)
+
+---
+
+### Quantifying the effect of workflow interruptions on radiologist reporting time
+
+Added: 2026-12-04 | Source: [[Inbox/Papers/2026-12-04]]
+Merel Huisman, Gerjon Hannink, Mathias Prokop | Insights into Imaging | 2026-12-03
+[10.1186/s13244-026-02487-y](https://doi.org/10.1186/s13244-026-02487-y)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
 
 ### Toward truly agentic radiology AI: A multimodal architecture framework and differentiated implementation roadmap.
 
