@@ -4943,6 +4943,17 @@ Cameron A. Beeche, Joonghyun Kim, Walter R. Witschey | npj Digital Medicine | 20
 
 ---
 
+### Quantifying the effect of workflow interruptions on radiologist reporting time
+
+Added: 2026-12-04 | Source: [[Inbox/Papers/2026-12-04]]
+Merel Huisman, Gerjon Hannink, Mathias Prokop | Insights into Imaging | 2026-12-03
+[10.1186/s13244-026-02487-y](https://doi.org/10.1186/s13244-026-02487-y)
+
+> [!abstract]- Abstract
+> Abstract
+
+---
+
 # AI
 
 ### A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial
@@ -5031,17 +5042,6 @@ Yuhe Ke, Liyuan Jin, Nan Liu | npj Digital Medicine | 2026-12-04
 Added: 2026-12-04 | Source: [[Inbox/Papers/2026-12-04]]
 David Adam | Nature Medicine | 2026-12-03
 [10.1038/s41591-026-04795-8](https://doi.org/10.1038/s41591-026-04795-8)
-
----
-
-### Quantifying the effect of workflow interruptions on radiologist reporting time
-
-Added: 2026-12-04 | Source: [[Inbox/Papers/2026-12-04]]
-Merel Huisman, Gerjon Hannink, Mathias Prokop | Insights into Imaging | 2026-12-03
-[10.1186/s13244-026-02487-y](https://doi.org/10.1186/s13244-026-02487-y)
-
-> [!abstract]- Abstract
-> Abstract
 
 ---
 
